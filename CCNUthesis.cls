@@ -1456,7 +1456,7 @@
                   {
                     % logo
                     \fancyhead [ L ] 
-                      { \includegraphics[width = 7cm]{ doctorlogo.png } }
+                      { \includegraphics[width = 7cm]{ doctorlogo_black.png } }
                   }
                 % 页眉线
                 \__ccnu_headline:
@@ -1535,7 +1535,7 @@
                   {
                     % logo
                     \fancyhead [ L ] 
-                      { \includegraphics[width = 7cm]{ doctorlogo.png } }                
+                      { \includegraphics[width = 7cm]{ doctorlogo_black.png } }                
                   }
                 % 页眉线
                 \__ccnu_headline:
@@ -1634,7 +1634,7 @@
           {
             % logo
             \fancyhead [ L ] 
-              { \includegraphics[width = 7cm]{ doctorlogo.png } }
+              { \includegraphics[width = 7cm]{ doctorlogo_black.png } }
           }
       }
     % 页眉线
@@ -1662,7 +1662,7 @@
           {
             % logo
             \fancyhead [ L ] 
-              { \includegraphics[width = 7cm]{ doctorlogo.png } }
+              { \includegraphics[width = 7cm]{ doctorlogo_black.png } }
           }
       }
     % 页眉线
