@@ -1098,7 +1098,7 @@
 \bool_if:NT \g__ccnu_draft_bool { \geometry { showframe } }
 
 % 图片路径
-\graphicspath{{figures/}{logo/}{copyright/}}
+\graphicspath{{images/}}
 
 
 % 列表环境设置
@@ -1402,7 +1402,7 @@
                   {
                     % logo
                     \fancyhead [ L ] 
-                      { \includegraphics[width = 5cm]{ logo / masterlogo_black.png } }
+                      { \includegraphics[width = 5cm]{ masterlogo_black.png } }
                   }
                 % 页眉线
                 \__ccnu_headline:
@@ -1418,7 +1418,7 @@
                   {
                     % logo
                     \fancyhead [ L ] 
-                      { \includegraphics[width = 5cm]{ logo / masterlogo.png } }
+                      { \includegraphics[width = 5cm]{ masterlogo.png } }
                   }
                 % 页眉线
                 \__ccnu_headline:
@@ -1440,7 +1440,7 @@
                   {
                     % logo
                     \fancyhead [ L ] 
-                      { \includegraphics[width = 7cm]{ logo / doctorlogo_black.png } }
+                      { \includegraphics[width = 7cm]{ doctorlogo_black.png } }
                   }
                 % 页眉线
                 \__ccnu_headline:
@@ -1456,7 +1456,7 @@
                   {
                     % logo
                     \fancyhead [ L ] 
-                      { \includegraphics[width = 7cm]{ logo / doctorlogo.png } }
+                      { \includegraphics[width = 7cm]{ doctorlogo.png } }
                   }
                 % 页眉线
                 \__ccnu_headline:
@@ -1484,7 +1484,7 @@
                   {
                     % logo
                     \fancyhead [ L ] 
-                      { \includegraphics[width = 5cm]{ logo / masterlogo_black.png } }
+                      { \includegraphics[width = 5cm]{ masterlogo_black.png } }
                   }
                 % 页眉线
                 \__ccnu_headline:
@@ -1499,7 +1499,7 @@
                 {
                   % logo
                   \fancyhead [ L ] 
-                    { \includegraphics[width = 5cm]{ logo / masterlogo_black.png } }
+                    { \includegraphics[width = 5cm]{ masterlogo_black.png } }
                 }
               % 页眉线
               \__ccnu_headline:
@@ -1520,7 +1520,7 @@
                   {
                     % logo
                     \fancyhead [ L ] 
-                      { \includegraphics[width = 7cm]{ logo / doctorlogo_black.png } }                
+                      { \includegraphics[width = 7cm]{ doctorlogo_black.png } }                
                   }
                 % 页眉线
                 \__ccnu_headline:
@@ -1535,7 +1535,7 @@
                   {
                     % logo
                     \fancyhead [ L ] 
-                      { \includegraphics[width = 7cm]{ logo / doctorlogo.png } }                
+                      { \includegraphics[width = 7cm]{ doctorlogo.png } }                
                   }
                 % 页眉线
                 \__ccnu_headline:
@@ -1564,7 +1564,7 @@
           {
             % logo
             \fancyhead [ L ] 
-              { \includegraphics[ width = 5cm ]{ logo / masterlogo_black.png } }        
+              { \includegraphics[ width = 5cm ]{ masterlogo_black.png } }        
           }
       }
       {
@@ -1572,7 +1572,7 @@
           {
             % logo
             \fancyhead [ L ] 
-              { \includegraphics[ width = 5cm ]{ logo / masterlogo.png } }        
+              { \includegraphics[ width = 5cm ]{ masterlogo.png } }        
           }
       }
     % 页眉线
@@ -1593,7 +1593,7 @@
           {
             % logo
             \fancyhead [ L ] 
-              { \includegraphics[ width = 5cm ]{ logo / masterlogo_black.png } }        
+              { \includegraphics[ width = 5cm ]{ masterlogo_black.png } }        
           }
       }
       {
@@ -1601,7 +1601,7 @@
           {
             % logo
             \fancyhead [ L ] 
-              { \includegraphics[ width = 5cm ]{ logo / masterlogo.png } }        
+              { \includegraphics[ width = 5cm ]{ masterlogo.png } }        
           }
       }
     % 页眉线
@@ -1626,7 +1626,7 @@
           {
             % logo
             \fancyhead [ L ] 
-              { \includegraphics[width = 7cm]{ logo/ doctorlogo_black.png } }
+              { \includegraphics[width = 7cm]{ doctorlogo_black.png } }
           }
       }
       {
@@ -1634,7 +1634,7 @@
           {
             % logo
             \fancyhead [ L ] 
-              { \includegraphics[width = 7cm]{ logo/ doctorlogo.png } }
+              { \includegraphics[width = 7cm]{ doctorlogo.png } }
           }
       }
     % 页眉线
@@ -1654,7 +1654,7 @@
           {
             % logo
             \fancyhead [ L ] 
-              { \includegraphics[width = 7cm]{ logo/ doctorlogo_black.png } }
+              { \includegraphics[width = 7cm]{ doctorlogo_black.png } }
           }
       }
       {
@@ -1662,7 +1662,7 @@
           {
             % logo
             \fancyhead [ L ] 
-              { \includegraphics[width = 7cm]{ logo/ doctorlogo.png } }
+              { \includegraphics[width = 7cm]{ doctorlogo.png } }
           }
       }
     % 页眉线
@@ -2879,7 +2879,7 @@
               {
                 \includegraphics
                   [ height = 3.5em, width = 0.4\textwidth ]
-                  { logo / ccnulogo_blind.png } 
+                  { ccnulogo_blind.png } 
               };
           }
       }
@@ -2892,7 +2892,7 @@
           {
             \includegraphics
               [ height = 3.5em, width = 0.4\textwidth ]
-              { logo / ccnulogo.png } 
+              { ccnulogo.png } 
           };
       }
   }
@@ -3139,7 +3139,7 @@
           {
             \includegraphics
               [ height = 2.16cm, width = 8.15cm ]
-              { logo / ccnulogo.png } 
+              { ccnulogo_black.png }
           };
       }
   }
@@ -3155,7 +3155,7 @@
           {
             \includegraphics
               [ height = 2.16cm, width = 8.15cm ]
-              { logo / ccnulogo_black.png } 
+              { ccnulogo_black.png } 
           };
       }
   }
@@ -3172,7 +3172,7 @@
           {
             \includegraphics
               [ height = 4.8em ]
-              { logo / ccnulogo.png } 
+              { ccnulogo_black.png }
           };
       }
   }
@@ -3188,7 +3188,7 @@
           {
             \includegraphics
               [ height = 4.8em ]
-              { logo / ccnulogo_black.png } 
+              { ccnulogo_black.png } 
           };
       }
   }
@@ -3959,7 +3959,7 @@
                         {
                           \includegraphics
                             [ width = \Gm@layoutwidth, height = \Gm@layoutheight ]
-                              { copyright / Originality_Copyright_bachelor_remove_partial_schoolname.pdf }
+                              { Originality_Copyright_bachelor_remove_partial_schoolname.pdf }
                         };
                     }
                     {
@@ -3967,7 +3967,7 @@
                         {
                           \includegraphics
                             [ width = \Gm@layoutwidth, height = \Gm@layoutheight ]
-                              { copyright / Originality_Copyright_bachelor_remove_partial_schoolname_math.pdf }
+                              { Originality_Copyright_bachelor_remove_partial_schoolname_math.pdf }
                         };
                     }
                 \end{tikzpicture}
@@ -3981,7 +3981,7 @@
                     {
                       \includegraphics
                         [ width = \Gm@layoutwidth, height = \Gm@layoutheight ]
-                          { copyright / Originality_Copyright_bachelor_remove_all_schoolname.pdf }
+                          { Originality_Copyright_bachelor_remove_all_schoolname.pdf }
                     };
                 \end{tikzpicture}
               }
@@ -3998,7 +3998,7 @@
                 {
                   \includegraphics
                     [ width = \Gm@layoutwidth, height = \Gm@layoutheight ]
-                      { copyright / Originality_Copyright_bachelor.pdf }
+                      { Originality_Copyright_bachelor.pdf }
                 };
             }
             {
@@ -4006,7 +4006,7 @@
                 {
                   \includegraphics
                     [ width = \Gm@layoutwidth, height = \Gm@layoutheight ]
-                      { copyright / Originality_Copyright_bachelor_math.pdf }
+                      { Originality_Copyright_bachelor_math.pdf }
                 };
             }
         \end{tikzpicture}
@@ -4049,7 +4049,7 @@
                     {
                       \includegraphics
                         [ width = \Gm@layoutwidth, height = \Gm@layoutheight ]
-                          { copyright / Originality_Copyright_master_doctor_blind.pdf }
+                          { Originality_Copyright_master_doctor_blind.pdf }
                     };
                 \end{tikzpicture}
               }
@@ -4067,7 +4067,7 @@
                     \includegraphics
                       % [ width = \Gm@layoutwidth, height = \Gm@layoutheight ]
                       [ width = \textwidth ]
-                        { copyright / Originality_Copyright_master_doctor_new.pdf }
+                        { Originality_Copyright_master_doctor_new.pdf }
                   };
               % \end{pgfonlayer}
             \end{tikzpicture}
@@ -4080,7 +4080,7 @@
                 {
                   \includegraphics
                     [ width = \Gm@layoutwidth, height = \Gm@layoutheight ]
-                      { copyright / Originality_Copyright_master_doctor_old.pdf }
+                      { Originality_Copyright_master_doctor_old.pdf }
                 };
             \end{tikzpicture}
           }
@@ -4133,7 +4133,7 @@
                     {
                       \includegraphics
                         [ width = \Gm@layoutwidth, height = \Gm@layoutheight ]
-                          { copyright / Originality_Copyright_master_doctor_blind.pdf }
+                          { Originality_Copyright_master_doctor_blind.pdf }
                     };
                 \end{tikzpicture}
               }
@@ -4149,7 +4149,7 @@
                 {
                   \includegraphics
                     [ width = \textwidth ]
-                      { copyright / Originality_Copyright_master_doctor_new.pdf }
+                      { Originality_Copyright_master_doctor_new.pdf }
                 };
             \end{tikzpicture}
           }
@@ -4161,7 +4161,7 @@
                 {
                   \includegraphics
                     [ width = \Gm@layoutwidth, height = \Gm@layoutheight ]
-                      { copyright / Originality_Copyright_master_doctor_old.pdf }
+                      { Originality_Copyright_master_doctor_old.pdf }
                 };
             \end{tikzpicture}
           }
